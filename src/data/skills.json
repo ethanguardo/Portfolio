@@ -1,0 +1,10 @@
+[
+  { "id": "routing-switching", "name": "Routing and switching", "group": "networking", "evidence": [] },
+  { "id": "tcp-ip", "name": "TCP/IP", "group": "networking", "evidence": [] },
+  { "id": "linux-admin", "name": "Linux administration", "group": "linux", "evidence": [] },
+  { "id": "tc-netem", "name": "tc / netem", "group": "linux", "evidence": [] },
+  { "id": "python", "name": "Python", "group": "automation", "evidence": [] },
+  { "id": "netmiko", "name": "Netmiko", "group": "automation", "evidence": [] },
+  { "id": "cisco-cml", "name": "Cisco Modeling Labs (CML)", "group": "tools", "evidence": [] },
+  { "id": "iperf3", "name": "iperf3", "group": "tools", "evidence": [] }
+]

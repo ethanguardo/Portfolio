@@ -1,0 +1,53 @@
+{
+  "name": "Ethan",
+  "location": "Sydney",
+  "headline": "TODO: one-line headline",
+  "summary": "TODO: short professional summary",
+  "focus": ["Networking", "Linux", "Homelabs", "Automation"],
+  "contact": {
+    "email": "TODO: public contact email",
+    "github": "TODO: GitHub profile URL",
+    "linkedin": "TODO: LinkedIn profile URL"
+  },
+  "experience": [
+    {
+      "role": "Level 2 Technical Support Engineer",
+      "organisation": "Telus Health",
+      "area": "IT operations",
+      "start": "TODO: start date",
+      "end": "Present",
+      "current": true
+    },
+    {
+      "role": "L2 IT Support Engineer",
+      "organisation": "TODO: MSP name (or keep as 'Managed service provider')",
+      "start": "TODO: start date",
+      "end": "TODO: end date",
+      "current": false
+    }
+  ],
+  "education": [
+    {
+      "institution": "UNSW",
+      "program": "TODO: degree title",
+      "field": "Computer Science",
+      "expectedCompletion": "May 2027",
+      "status": "in-progress"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "ccna",
+      "name": "CCNA",
+      "issuer": "Cisco",
+      "status": "earned",
+      "date": "November 2026"
+    },
+    {
+      "id": "ccnp-enterprise",
+      "name": "CCNP Enterprise",
+      "issuer": "Cisco",
+      "status": "in-progress"
+    }
+  ]
+}

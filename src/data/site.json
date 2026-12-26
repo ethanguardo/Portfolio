@@ -1,0 +1,12 @@
+{
+  "title": "Ethan — Infrastructure Engineering Portfolio",
+  "description": "TODO: site description for search engines and link previews",
+  "nav": [
+    { "label": "Home", "path": "/" },
+    { "label": "Projects", "path": "/projects" },
+    { "label": "Labs", "path": "/labs" },
+    { "label": "Homelab", "path": "/homelab" },
+    { "label": "Skills", "path": "/skills" },
+    { "label": "About", "path": "/about" }
+  ]
+}
